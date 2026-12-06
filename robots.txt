@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aitechnotes.com/sitemap.xml
+Sitemap: https://aitechnotes.com.ng/sitemap.xml

@@ -5,14 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SQL simplified: study notes for beginners | AiTech Notes</title>
 <meta name="description" content="What SQL is, its three command types (DDL, DML, DCL), table schemas, flat tables vs star schema, and a short quiz.">
-<link rel="canonical" href="https://aitechnotes.com/posts/sql-simplified-study-notes.html">
+<link rel="canonical" href="https://aitechnotes.com.ng/posts/sql-simplified-study-notes.html">
 <meta property="og:site_name" content="AiTech Notes">
 <meta property="og:title" content="SQL simplified: study notes for beginners | AiTech Notes">
 <meta property="og:description" content="What SQL is, its three command types (DDL, DML, DCL), table schemas, flat tables vs star schema, and a short quiz.">
-<meta property="og:url" content="https://aitechnotes.com/posts/sql-simplified-study-notes.html">
+<meta property="og:url" content="https://aitechnotes.com.ng/posts/sql-simplified-study-notes.html">
 <meta property="og:type" content="article">
 <link rel="stylesheet" href="../style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "SQL simplified: study notes for beginners", "description": "What SQL is, its three command types (DDL, DML, DCL), table schemas, flat tables vs star schema, and a short quiz.", "datePublished": "2026-11-17", "author": {"@type": "Organization", "name": "AiTech Notes"}, "publisher": {"@type": "Organization", "name": "AiTech Notes"}, "mainEntityOfPage": "https://aitechnotes.com/posts/sql-simplified-study-notes.html"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "SQL simplified: study notes for beginners", "description": "What SQL is, its three command types (DDL, DML, DCL), table schemas, flat tables vs star schema, and a short quiz.", "datePublished": "2026-11-17", "author": {"@type": "Organization", "name": "AiTech Notes"}, "publisher": {"@type": "Organization", "name": "AiTech Notes"}, "mainEntityOfPage": "https://aitechnotes.com.ng/posts/sql-simplified-study-notes.html", "image": "https://aitechnotes.com.ng/images/og-sql-simplified-study-notes.jpg"}</script>
+<meta property="og:image" content="https://aitechnotes.com.ng/images/og-sql-simplified-study-notes.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SQL (Structured Query Language) simplified study notes cover">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://aitechnotes.com.ng/images/og-sql-simplified-study-notes.jpg">
 </head>
 <body>
 <header class="site-header">
@@ -24,6 +30,7 @@
     <nav class="nav" id="mainNav" aria-label="Main">
       <a href="../index.html" aria-current="page">Notes</a>
       <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
     </nav>
   </div>
 </header>
@@ -34,7 +41,6 @@
     <span class="tag">SQL</span>
     <h1>SQL simplified: study notes for beginners</h1>
     <p class="meta">By AiTech Notes &middot; <time datetime="2026-11-17">17 Nov 2026</time> &middot; 9 min read</p>
-    <img class="cover" src="../images/sql-cover.webp" alt="SQL (Structured Query Language) simplified study notes cover">
     <nav class="toc" aria-label="On this page"><strong>In this note</strong><ol><li><a href="#1-what-is-sql">What is SQL?</a></li><li><a href="#2-the-three-main-categories-of-sql">The three main categories of SQL</a></li><li><a href="#3-modelling-real-world-problems-as-database-problems">Modelling real-world problems as database problems</a></li><li><a href="#4-creating-table-schemas">Creating table schemas</a></li><li><a href="#5-modelling-of-tables">Modelling of tables</a></li><li><a href="#6-test-your-understanding">Test your understanding</a></li></ol></nav>
     <div class="content"><p>These notes explain what SQL is, the three main groups of SQL commands, how to turn a real-world problem into database tables, and two common ways of modelling data.</p><h2 id="1-what-is-sql">1. What is SQL?</h2><p>SQL stands for <strong>Structured Query Language</strong>.</p><ul><li>SQL is a language used to communicate with relational databases.</li><li>It is used to create, manage, retrieve, update and delete data in databases.</li><li>It lets users interact with the tables in a database.</li></ul><p><strong>Example:</strong> a school database can use SQL to store and manage student records, staff details, courses and classrooms.</p><h2 id="2-the-three-main-categories-of-sql">2. The three main categories of SQL</h2><h3>Data Definition Language (DDL)</h3><p>DDL defines or changes the structure of a database. It is commonly used by database administrators and database engineers.</p><div class="table-wrap"><table><thead><tr><th>Command</th><th>Function</th></tr></thead><tbody><tr><td>CREATE</td><td>Creates a database or table</td></tr><tr><td>ALTER</td><td>Modifies an existing table</td></tr><tr><td>DROP</td><td>Deletes a table or database structure</td></tr><tr><td>TRUNCATE</td><td>Removes all records from a table</td></tr></tbody></table></div><pre><code>CREATE TABLE Students (
     Student_id INT PRIMARY KEY,
@@ -79,10 +85,12 @@ Courses ---- Enrolments ---- Staff
                  |
                  |
              Classrooms</code></pre><p><strong>Advantages</strong></p><ul><li>Makes reporting and analysis easier.</li><li>Reduces unnecessary repetition in analytical datasets.</li><li>Helps organise large amounts of data.</li><li>Useful for business intelligence and data warehousing.</li></ul><h2 id="6-test-your-understanding">6. Test your understanding</h2><p>Try each question first, then open the answer.</p><ol class="quiz"><li><strong>What does SQL stand for?</strong><ul><li>Structured Query Language</li><li>Simple Question Language</li><li>System Query Logic</li></ul><details><summary>Show answer</summary><p>Structured Query Language</p></details></li><li><strong>Which SQL category is used to create and modify table structures?</strong><ul><li>DML</li><li>DDL</li><li>DCL</li></ul><details><summary>Show answer</summary><p>DDL</p></details></li><li><strong>Which command retrieves records from a table?</strong><ul><li>INSERT</li><li>UPDATE</li><li>SELECT</li></ul><details><summary>Show answer</summary><p>SELECT</p></details></li><li><strong>What does CRUD stand for?</strong><ul><li>Create, Read, Update, Delete</li><li>Create, Remove, Undo, Drop</li><li>Copy, Retrieve, Update, Display</li></ul><details><summary>Show answer</summary><p>Create, Read, Update, Delete</p></details></li><li><strong>What is the central table in a star schema called?</strong><ul><li>Dimension table</li><li>Fact table</li><li>Flat table</li></ul><details><summary>Show answer</summary><p>Fact table</p></details></li></ol></div>
-    <p class="report">Spotted a mistake in this note? <a href="mailto:hello@aitechnotes.com?subject=Correction%3A%20SQL%20simplified%3A%20study%20notes%20for%20beginners">Tell us</a> and we will fix it.</p>
+    <p class="report">Spotted a mistake in this note? <a href="https://forms.gle/jvrJ2umrwfXXxMVD8" target="_blank" rel="noopener">Send us a message</a> and we will fix it.</p>
     <aside class="related">
       <h2>More notes</h2>
       <ul>
+      <li><a href="exploratory-data-analysis-eda-study-notes.html">Exploratory Data Analysis (EDA): study notes</a></li>
+      <li><a href="github-desktop-collaboration-workflow.html">Collaboration workflow using GitHub Desktop</a></li>
       <li><a href="hypothesis-testing-in-spss.html">Hypothesis testing in SPSS: a step-by-step guide</a></li>
       </ul>
     </aside>
@@ -92,7 +100,11 @@ Courses ---- Enrolments ---- Staff
 <footer class="site-footer">
   <div class="wrap">
     <span>&copy; 2026 AiTech Notes. All rights reserved.</span>
-    <span>Contact: <a href="mailto:hello@aitechnotes.com">hello@aitechnotes.com</a></span>
+    <ul class="footer-links">
+      <li><a href="../privacy.html">Privacy Policy</a></li>
+      <li><a href="../terms.html">Terms &amp; Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
   </div>
 </footer>
 <script src="../site.js"></script>

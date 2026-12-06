@@ -218,6 +218,8 @@ a { color: inherit; }
 .related a:hover { text-decoration: underline; }
 .post .cover { aspect-ratio: 3 / 2; object-fit: cover; }
 .thumb { aspect-ratio: 3 / 2; }
+.post .content h4 { font-size: 1.02rem; font-weight: 700; color: var(--ink); margin: 1.5rem 0 .4rem; }
+.quiz ol { margin: .4rem 0 .8rem; }
 .post .content h3 { font-family: var(--sans); font-size: 1.1rem; color: var(--ink); margin: 1.6rem 0 .5rem; }
 .post .content ul, .post .content ol { margin: 0 0 1.2rem; padding-left: 1.3rem; }
 .post .content li { margin-bottom: .3rem; }
@@ -251,6 +253,8 @@ a { color: inherit; }
 }
 .post .content strong { color: var(--ink); }
 .table-wrap { border: 1px solid #e8ecf4; border-radius: 10px; }
+.post .content th, .post .content td { white-space: normal; vertical-align: top; }
+.post .content td:first-child, .post .content th:first-child { min-width: 5.5rem; }
 .post .content th { background: #f3f7ff; border-bottom: 2px solid var(--blue-700); }
 .post .content tbody tr:nth-child(even) td { background: #fafbfe; }
 .post .content tbody tr:last-child td { border-bottom: 0; }
@@ -259,7 +263,13 @@ a { color: inherit; }
 .post > .tag { display: inline-block; margin-top: .25rem; }
 .report { font-family: var(--sans); font-size: .95rem; color: var(--muted); margin: 2.5rem 0 0; }
 .report a, .site-footer a { color: var(--blue-700); }
+.post .content a { color: var(--blue-700); }
 @media (min-width: 1024px) { .grid { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); } }
+.footer-links { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; margin: 0; padding: 0; list-style: none; }
+.footer-links a { color: var(--muted); text-decoration: none; }
+.footer-links a:hover { color: var(--blue-700); text-decoration: underline; }
+a.btn, .post .content a.btn { display: inline-block; background: var(--blue-700); color: #fff; font-family: var(--sans); font-weight: 700; text-decoration: none; padding: .8rem 1.5rem; border-radius: 10px; transition: background .2s; }
+a.btn:hover, .post .content a.btn:hover { background: var(--blue-900); }
 .toc { background: #fafbfe; border: 1px solid #e8ecf4; border-radius: 12px; padding: 1rem 1.2rem 1.1rem; margin: 0 0 2rem; font-family: var(--sans); }
 .toc strong { display: block; margin-bottom: .5rem; color: var(--ink); }
 .toc ol { margin: 0; padding-left: 1.3rem; display: grid; gap: .3rem; }
