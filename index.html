@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AiTech Notes</title>
 <meta name="description" content="Simple, practical notes on technology, tools and learning.">
-<link rel="canonical" href="https://aitechnotes.com/">
+<link rel="canonical" href="https://aitechnotes.com.ng/">
 <meta property="og:site_name" content="AiTech Notes">
 <meta property="og:title" content="AiTech Notes">
 <meta property="og:description" content="Simple, practical notes on technology, tools and learning.">
-<meta property="og:url" content="https://aitechnotes.com/">
+<meta property="og:url" content="https://aitechnotes.com.ng/">
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="style.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AiTech Notes", "url": "https://aitechnotes.com/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "AiTech Notes", "url": "https://aitechnotes.com.ng/"}</script>
 </head>
 <body>
 <header class="site-header">
@@ -24,6 +24,7 @@
     <nav class="nav" id="mainNav" aria-label="Main">
       <a href="index.html" aria-current="page">Notes</a>
       <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
     </nav>
   </div>
 </header>
@@ -37,10 +38,34 @@
 <div class="wrap">
   <div class="filters" role="group" aria-label="Filter posts by category">
         <button class="chip" type="button" aria-pressed="true" data-cat="All">All</button>
+        <button class="chip" type="button" aria-pressed="false" data-cat="Data Analysis">Data Analysis</button>
+        <button class="chip" type="button" aria-pressed="false" data-cat="GitHub">GitHub</button>
         <button class="chip" type="button" aria-pressed="false" data-cat="SPSS">SPSS</button>
         <button class="chip" type="button" aria-pressed="false" data-cat="SQL">SQL</button>
   </div>
   <ul class="grid">
+      <li data-cat="Data Analysis">
+        <a class="card" href="posts/exploratory-data-analysis-eda-study-notes.html">
+          <img class="thumb" src="images/data.svg" alt="" loading="lazy">
+          <div class="card-body">
+            <span class="tag">Data Analysis</span>
+            <h2>Exploratory Data Analysis (EDA): study notes</h2>
+            <p>Graphical and non-graphical EDA, univariate, bivariate and multivariate analysis, common tools, a worked example, a quiz and a practical assignment.</p>
+            <span class="meta">19 Nov 2026 &middot; 14 min read</span>
+          </div>
+        </a>
+      </li>
+      <li data-cat="GitHub">
+        <a class="card" href="posts/github-desktop-collaboration-workflow.html">
+          <img class="thumb" src="images/github-cover-640.webp" alt="" loading="lazy">
+          <div class="card-body">
+            <span class="tag">GitHub</span>
+            <h2>Collaboration workflow using GitHub Desktop</h2>
+            <p>A step-by-step guide to cloning, branching, committing, pushing and opening a pull request with GitHub Desktop.</p>
+            <span class="meta">18 Nov 2026 &middot; 5 min read</span>
+          </div>
+        </a>
+      </li>
       <li data-cat="SPSS">
         <a class="card" href="posts/hypothesis-testing-in-spss.html">
           <img class="thumb" src="images/spss-cover-640.webp" alt="" loading="lazy">
@@ -69,7 +94,11 @@
 <footer class="site-footer">
   <div class="wrap">
     <span>&copy; 2026 AiTech Notes. All rights reserved.</span>
-    <span>Contact: <a href="mailto:hello@aitechnotes.com">hello@aitechnotes.com</a></span>
+    <ul class="footer-links">
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms &amp; Disclaimer</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
   </div>
 </footer>
 <script src="site.js"></script>

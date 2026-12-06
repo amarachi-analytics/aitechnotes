@@ -1,7 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://aitechnotes.com/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://aitechnotes.com/about.html</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://aitechnotes.com/posts/hypothesis-testing-in-spss.html</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://aitechnotes.com/posts/sql-simplified-study-notes.html</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://aitechnotes.com.ng/</loc><lastmod>2026-11-19</lastmod></url>
+  <url><loc>https://aitechnotes.com.ng/about.html</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://aitechnotes.com.ng/contact.html</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://aitechnotes.com.ng/privacy.html</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://aitechnotes.com.ng/terms.html</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://aitechnotes.com.ng/posts/exploratory-data-analysis-eda-study-notes.html</loc><lastmod>2026-11-19</lastmod></url>
+  <url><loc>https://aitechnotes.com.ng/posts/github-desktop-collaboration-workflow.html</loc><lastmod>2026-11-18</lastmod></url>
+  <url><loc>https://aitechnotes.com.ng/posts/hypothesis-testing-in-spss.html</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://aitechnotes.com.ng/posts/sql-simplified-study-notes.html</loc><lastmod>2026-11-17</lastmod></url>
 </urlset>

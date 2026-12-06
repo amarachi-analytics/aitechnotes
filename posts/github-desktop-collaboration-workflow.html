@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collaboration workflow using GitHub Desktop | AiTech Notes</title>
+<meta name="description" content="A step-by-step guide to cloning, branching, committing, pushing and opening a pull request with GitHub Desktop.">
+<link rel="canonical" href="https://aitechnotes.com.ng/posts/github-desktop-collaboration-workflow.html">
+<meta property="og:site_name" content="AiTech Notes">
+<meta property="og:title" content="Collaboration workflow using GitHub Desktop | AiTech Notes">
+<meta property="og:description" content="A step-by-step guide to cloning, branching, committing, pushing and opening a pull request with GitHub Desktop.">
+<meta property="og:url" content="https://aitechnotes.com.ng/posts/github-desktop-collaboration-workflow.html">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Collaboration workflow using GitHub Desktop", "description": "A step-by-step guide to cloning, branching, committing, pushing and opening a pull request with GitHub Desktop.", "datePublished": "2026-11-18", "author": {"@type": "Organization", "name": "AiTech Notes"}, "publisher": {"@type": "Organization", "name": "AiTech Notes"}, "mainEntityOfPage": "https://aitechnotes.com.ng/posts/github-desktop-collaboration-workflow.html", "image": "https://aitechnotes.com.ng/images/og-github-desktop-collaboration-workflow.jpg"}</script>
+<meta property="og:image" content="https://aitechnotes.com.ng/images/og-github-desktop-collaboration-workflow.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GitHub Desktop collaboration workflow step-by-step guide cover">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://aitechnotes.com.ng/images/og-github-desktop-collaboration-workflow.jpg">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="../index.html">AiTech Notes</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="Main">
+      <a href="../index.html" aria-current="page">Notes</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="wrap">
+  <article class="post">
+    <a class="back" href="../index.html">&larr; All posts</a>
+    <span class="tag">GitHub</span>
+    <h1>Collaboration workflow using GitHub Desktop</h1>
+    <p class="meta">By AiTech Notes &middot; <time datetime="2026-11-18">18 Nov 2026</time> &middot; 5 min read</p>
+    <nav class="toc" aria-label="On this page"><strong>In this note</strong><ol><li><a href="#the-cycle-at-a-glance">The cycle at a glance</a></li><li><a href="#1-clone-download-the-project">Clone (download) the project</a></li><li><a href="#2-fetch-and-pull-get-the-latest-updates">Fetch and pull (get the latest updates)</a></li><li><a href="#3-create-a-branch-your-sandbox">Create a branch (your sandbox)</a></li><li><a href="#4-make-your-changes-locally">Make your changes locally</a></li><li><a href="#5-commit-save-your-progress">Commit (save your progress)</a></li><li><a href="#6-publish-and-push-upload-to-github">Publish and push (upload to GitHub)</a></li><li><a href="#7-create-a-pull-request-request-a-review">Create a pull request (request a review)</a></li><li><a href="#8-the-final-step-on-github-com">The final step (on GitHub.com)</a></li></ol></nav>
+    <div class="content"><p>This is a step-by-step workflow for collaborating on a project with GitHub Desktop, from start to finish. Think of it as a cycle: pull down the latest version, isolate your new work, make your changes, and send them back up for review.</p><h2 id="the-cycle-at-a-glance">The cycle at a glance</h2><div class="table-wrap"><table><thead><tr><th>Step</th><th>What you do</th></tr></thead><tbody><tr><td>1</td><td>Clone the project to your computer</td></tr><tr><td>2</td><td>Fetch and pull the latest updates</td></tr><tr><td>3</td><td>Create a branch for your work</td></tr><tr><td>4</td><td>Make your changes</td></tr><tr><td>5</td><td>Commit your changes</td></tr><tr><td>6</td><td>Publish or push the branch</td></tr><tr><td>7</td><td>Create a pull request</td></tr><tr><td>8</td><td>Merge the pull request</td></tr></tbody></table></div><h2 id="1-clone-download-the-project">1. Clone (download) the project</h2><p>Before you can work, you need a local copy of the repository on your computer.</p><ul><li>Open GitHub Desktop and click <strong>File → Clone repository</strong>.</li><li>Select your project from the list, or click the <strong>URL</strong> tab and paste the web link to the repository.</li><li>Choose a location on your computer to save it and click <strong>Clone</strong>.</li></ul><h2 id="2-fetch-and-pull-get-the-latest-updates">2. Fetch and pull (get the latest updates)</h2><p>Always start your workday by making sure you have your team’s latest changes, so you don’t accidentally work on outdated files.</p><ul><li>Click the <strong>Fetch origin</strong> button at the top right.</li><li>If your team has uploaded new work, the button text changes to <strong>Pull origin</strong>. Click it to sync those updates down to your computer.</li></ul><h2 id="3-create-a-branch-your-sandbox">3. Create a branch (your sandbox)</h2><blockquote>Never make changes directly to the main branch.</blockquote><p>A new branch acts like a parallel copy where you can safely experiment without breaking the live project.</p><ul><li>Click the <strong>Current Branch</strong> dropdown at the top center. It usually says <em>main</em> or <em>master</em> by default.</li><li>Click <strong>New Branch</strong>.</li><li>Give it a short, descriptive name, such as <code>update-logo</code> or <code>fix-typo-homepage</code>, and click <strong>Create Branch</strong>.</li></ul><h2 id="4-make-your-changes-locally">4. Make your changes locally</h2><p>Now you can set GitHub Desktop aside for a moment and do your actual work.</p><ul><li>In GitHub Desktop, click <strong>Repository → Show in Finder</strong> (Mac) or <strong>Show in Explorer</strong> (Windows). This opens the project folder on your computer.</li><li>Open, edit, add or delete files using your normal tools, such as VS Code, Photoshop, MS Word or Notepad.</li><li>Save your files normally.</li></ul><h2 id="5-commit-save-your-progress">5. Commit (save your progress)</h2><p>When you switch back to GitHub Desktop, you will see that it has automatically tracked every change you made in that folder.</p><ul><li>Look at the left sidebar to see your changed files.</li><li>In the <strong>Summary</strong> box at the bottom left, type a short description of what you did, for example “Updated the company logo to the 2026 version”.</li><li>Click the blue <strong>Commit to [your-branch-name]</strong> button.</li></ul><blockquote>A commit saves a snapshot of your progress on your computer. It is not online yet.</blockquote><h2 id="6-publish-and-push-upload-to-github">6. Publish and push (upload to GitHub)</h2><p>Now move your saved snapshot from your computer onto the internet.</p><ul><li>Click the <strong>Publish branch</strong> button at the top.</li><li>If you have already published the branch and are just adding more changes, the button says <strong>Push origin</strong> instead.</li></ul><h2 id="7-create-a-pull-request-request-a-review">7. Create a pull request (request a review)</h2><p>Once your branch is online, you ask your team to merge it back into the main project.</p><ul><li>After pushing, a button appears in the middle of the screen: <strong>Create Pull Request</strong>. Click it.</li><li>Your web browser opens GitHub.com.</li><li>Review your summary, add any extra notes for your team, and click the green <strong>Create pull request</strong> button.</li></ul><h2 id="8-the-final-step-on-github-com">8. The final step (on GitHub.com)</h2><p>Your team can now see your changes online. Once they review your work, they (or you) click <strong>Merge pull request</strong> on the website.</p><p>After it is merged, switch your <strong>Current Branch</strong> in GitHub Desktop back to <em>main</em>, click <strong>Pull origin</strong>, and start the cycle again for your next task.</p></div>
+    <p class="report">Spotted a mistake in this note? <a href="https://forms.gle/jvrJ2umrwfXXxMVD8" target="_blank" rel="noopener">Send us a message</a> and we will fix it.</p>
+    <aside class="related">
+      <h2>More notes</h2>
+      <ul>
+      <li><a href="exploratory-data-analysis-eda-study-notes.html">Exploratory Data Analysis (EDA): study notes</a></li>
+      <li><a href="hypothesis-testing-in-spss.html">Hypothesis testing in SPSS: a step-by-step guide</a></li>
+      <li><a href="sql-simplified-study-notes.html">SQL simplified: study notes for beginners</a></li>
+      </ul>
+    </aside>
+  </article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; 2026 AiTech Notes. All rights reserved.</span>
+    <ul class="footer-links">
+      <li><a href="../privacy.html">Privacy Policy</a></li>
+      <li><a href="../terms.html">Terms &amp; Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="../site.js"></script>
+</body>
+</html>
